@@ -1,4 +1,7 @@
 # 5toazul-Isabella-Pachon
+
+https://www.gigaglitters.com/g/0yni12ghmz0.gif
+
 Pensamiento computacional clase del 24/09/26 creación de GitHub
 
 tinkercad: https://www.tinkercad.com/
