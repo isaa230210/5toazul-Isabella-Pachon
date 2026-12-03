@@ -1,6 +1,7 @@
 # 5toazul-Isabella-Pachon
 
-https://www.gigaglitters.com/g/0yni12ghmz0.gif
+<img width="1078" height="90" alt="image" src="https://github.com/user-attachments/assets/37c85606-a581-4cc0-98fe-8fae20db9a9b" />
+
 
 Pensamiento computacional clase del 24/09/26 creación de GitHub
 
