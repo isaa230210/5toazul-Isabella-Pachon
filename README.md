@@ -408,8 +408,6 @@ https://www.tinkercad.com/things/grzOCsLaupL-brave-bigery-leelo/editel?returnTo=
 
 2) Concentrarme más en trabajos en grupos. Tiendo a dispersarme y a irritarme constantemente en clases, debo de mantener la calma y mantener la armonía en el grupo para terminar más rápido y bien.
 
-<img width="966" height="241" alt="image" src="https://github.com/user-attachments/assets/93ccf580-64de-48b1-ad68-7049913aa7b4" />
-
 <img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/5745215b-eb75-48fb-866e-53a356f14375" />
 
 <img width="1164" height="90" alt="image" src="https://github.com/user-attachments/assets/7e7dc06d-227a-4186-8323-0d6e8f99f4b2" />
