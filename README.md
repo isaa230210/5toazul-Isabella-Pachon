@@ -398,3 +398,10 @@ https://www.tinkercad.com/things/grzOCsLaupL-brave-bigery-leelo/editel?returnTo=
 <img width="1187" height="1113" alt="image" src="https://github.com/user-attachments/assets/47e9e98b-a3ff-4778-bf4f-57fa80735ae6" />
 
 <img width="1362" height="947" alt="image" src="https://github.com/user-attachments/assets/26b5f830-62a6-40b8-bd4e-a697828ae7aa" />
+
+<img width="503" height="110" alt="image" src="https://github.com/user-attachments/assets/00468448-5b36-4b89-9b3b-511a8c264b40" />
+
+1) Saber como aprovechar el tiempo dentro de clases. Muchas veces, termino las actividades en la casa, cuando realmente debería hacerlas en clase. Tengo que agilizar y concentrarme para poder terminar las cosas en su debido tiempo.
+
+2) Concentrarme más en trabajos en grupos. Tiendo a dispersarme y a irritarme constantemente en clases, debo de mantener la calma y mantener la armonía en el grupo para terminar más rápido y bien.
+
